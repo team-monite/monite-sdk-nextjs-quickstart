@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Monite SDK + Next.js Quickstart
+
+A lightweight Next.js starter project demonstrating integration with the Monite React SDK.
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Prerequisites](#prerequisites)
+- [Getting Started](#getting-started)
+- [Available Scripts](#available-scripts)
+- [Usage](#usage)
+- [Learn More](#learn-more)
+- [Deployment](#deployment)
+- [License](#license)
+
+---
+
+## Overview
+
+This repository contains a minimal Next.js application initialized via `create-next-app`, configured to demonstrate embedding the Monite React SDK within a Next.js environment.
+
+---
+
+## Features
+
+- Built using Next.js (JavaScript)
+- Supports hot-reloading via the Next.js dev server
+- Automatically optimizes and loads **Geist** font via `next/font` integration
+
+---
+
+## Prerequisites
+
+Ensure you have the following installed:
+
+- Node.js (recommended LTS version)
+- A package manager: `npm`, `yarn`, `pnpm`, or `bun`
+
+---
 
 ## Getting Started
 
-First, run the development server:
+1. Clone the repo:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+   ```bash
+   git clone https://github.com/team-monite/monite-sdk-nextjs-quickstart.git
+   cd monite-sdk-nextjs-quickstart
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies using your preferred manager:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+   ```bash
+   npm install
+   # or
+   yarn install
+   # or
+   pnpm install
+   # or
+   bun install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   # or
+   pnpm dev
+   # or
+   bun dev
+   ```
+
+4. Open your browser and navigate to `http://localhost:3000` to see your app in action.
+
+---
+
+## Available Scripts
+
+- `dev`: Launches the development server with hot-reloading (via `npm run dev`, `yarn dev`, etc.)
+- (Add any additional scripts from `package.json` here as needed)
+
+---
+
+## Usage
+
+- Modify the UI by editing files under `app/page.tsx`
+- Changes update in real time via hot-reloading
+- Integrate Monite React components inside your UI—refer to Monite’s React SDK Quick Start guide for setup details
+
+---
 
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+- [Next.js Documentation — learn about Next.js features and API](https://nextjs.org/docs)
+- [Interactive Next.js Tutorial — Learn Next.js](https://nextjs.org/learn)
+- [Monite React SDK Quick Start Guide](https://docs.monite.com/docs/quick-start-react)
+- [Monite SDK Monorepo](https://github.com/team-monite/monite-sdk)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
+The easiest way to deploy is via [Vercel](https://vercel.com), creator of Next.js. Check out the Next.js deployment docs for guidance.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for details.
