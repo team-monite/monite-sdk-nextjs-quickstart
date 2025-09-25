@@ -1,0 +1,56 @@
+/* ===== Monite table look (scoped) ===== */
+:root {
+  --monite-table-border: #e5e7eb;
+  --monite-table-header-bg: #f9fafb;
+  --monite-table-row-hover: #f3f4f6;
+  --monite-muted: #6b7280;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --monite-table-border: #2a2a2a;
+    --monite-table-header-bg: #111214;
+    --monite-table-row-hover: #131417;
+    --monite-muted: #9ca3af;
+  }
+}
+
+/* Scope all styles to your Monite area */
+.monite-scope {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* If the SDK renders native <table> elements, these will apply */
+.monite-scope table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--monite-table-border);
+  background: var(--background);
+  border-radius: 12px; /* browsers that respect rounded tables */
+}
+
+.monite-scope th,
+.monite-scope td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--monite-table-border);
+  vertical-align: middle;
+}
+
+.monite-scope thead th {
+  background: var(--monite-table-header-bg);
+  text-align: left;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  color: var(--foreground);
+}
+
+.monite-scope tr:last-child td { border-bottom: 0; }
+.monite-scope tbody tr:hover td { background: var(--monite-table-row-hover); }
+
+.monite-scope .text-right { text-align: right; }
+.monite-scope .text-center { text-align: center; }
+.monite-scope .muted { color: var(--monite-muted); }
